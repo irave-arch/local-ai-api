@@ -38,9 +38,13 @@ To use another model, put its name first: `MODEL=qwen3.5:2b docker compose up --
 
 ## Benchmark
 
-Measured on: _your computer and GPU memory_
+Measured on: Lenovo LOQ, NVIDIA RTX 5060 Ti (8 GB), Windows 11 with WSL 2
 
-_Paste the table from benchmark.md here._
+| Model | Tokens per second | First token (s) | Memory (GB) | On GPU |
+| --- | --- | --- | --- | --- |
+| qwen3.5:2b | 142.2 | 0.03 | 2.4 | 100% |
+| qwen3.5:4b | 104.7 | 0.05 | 3.1 | 100% |
+| qwen3.5:9b | 47.3 | 0.09 | 6.3 | 87% |
 
 Run it yourself with `uv run benchmark.py`. You need [Ollama](https://ollama.com) and [uv](https://docs.astral.sh/uv/).
 
